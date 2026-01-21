@@ -1,0 +1,585 @@
+/* Visually Hidden Class for Screen Readers */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* Login Page Specific Styles */
+
+.login-page {
+    background-color: #f1f3f6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.login-page .navbar {
+    margin-bottom: 0;
+}
+
+/* Login Container */
+.login-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    min-height: calc(100vh - 200px);
+}
+
+.login-box {
+    background-color: white;
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    max-width: 900px;
+    width: 100%;
+    overflow: hidden;
+}
+
+/* Login Form Section */
+.login-form-section {
+    flex: 1;
+    padding: 40px;
+    border-right: 1px solid #f0f0f0;
+}
+
+.login-title {
+    font-size: 28px;
+    font-weight: 600;
+    color: #212121;
+    margin-bottom: 10px;
+}
+
+.login-subtitle {
+    font-size: 14px;
+    color: #878787;
+    margin-bottom: 30px;
+}
+
+.login-form {
+    width: 100%;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #e0e0e0;
+    border-radius: 2px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.form-input:focus {
+    border-color: #2874f0;
+}
+
+.form-input::placeholder {
+    color: #878787;
+}
+
+.terms-text {
+    font-size: 12px;
+    color: #878787;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.terms-text .link {
+    color: #2874f0;
+    text-decoration: none;
+}
+
+.terms-text .link:hover {
+    text-decoration: underline;
+}
+
+.login-btn-submit {
+    width: 100%;
+    padding: 12px;
+    background-color: #fb641b;
+    color: white;
+    border: none;
+    border-radius: 2px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-bottom: 20px;
+}
+
+.login-btn-submit:hover {
+    background-color: #e55a15;
+}
+
+.divider {
+    text-align: center;
+    margin: 25px 0;
+    position: relative;
+}
+
+.divider::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background-color: #e0e0e0;
+}
+
+.divider span {
+    background-color: white;
+    padding: 0 15px;
+    color: #878787;
+    font-size: 12px;
+    position: relative;
+}
+
+.otp-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: white;
+    color: #2874f0;
+    border: 1px solid #2874f0;
+    border-radius: 2px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.otp-btn:hover {
+    background-color: #f0f7ff;
+}
+
+.otp-btn i {
+    font-size: 18px;
+}
+
+/* Sign Up Section */
+.signup-section {
+    flex: 1;
+    background: linear-gradient(135deg, #2874f0 0%, #1e5fc4 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    position: relative;
+    overflow: hidden;
+}
+
+.signup-content {
+    text-align: center;
+    color: white;
+    z-index: 1;
+}
+
+.signup-image {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    opacity: 0.9;
+}
+
+.signup-text h3 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.signup-text p {
+    font-size: 14px;
+    margin-bottom: 20px;
+    opacity: 0.9;
+}
+
+.signup-link {
+    display: inline-block;
+    padding: 12px 40px;
+    background-color: white;
+    color: #2874f0;
+    border-radius: 2px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.signup-link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Login Link Section */
+.login-link-section {
+    margin-top: 25px;
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #f0f0f0;
+}
+
+.login-link-section p {
+    font-size: 14px;
+    color: #878787;
+}
+
+.login-link-section .link {
+    color: #2874f0;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.login-link-section .link:hover {
+    text-decoration: underline;
+}
+
+/* Benefits List */
+.benefits-list {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+    text-align: left;
+}
+
+.benefits-list li {
+    padding: 10px 0;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.benefits-list li i {
+    color: #ffe500;
+    font-size: 16px;
+}
+
+/* Form Error Styles */
+.form-input.error {
+    border-color: #ff6161;
+    background-color: #fff8f8;
+}
+
+.error-message {
+    color: #ff6161;
+    font-size: 12px;
+    margin-top: 5px;
+    display: block;
+    animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Loading State */
+.login-btn-submit:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+.otp-btn:disabled {
+    background-color: #f0f0f0;
+    color: #ccc;
+    border-color: #ccc;
+    cursor: not-allowed;
+}
+
+/* Enhanced Form Group Styles */
+.form-group {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.form-group:focus-within {
+    transform: translateY(-2px);
+    transition: transform 0.2s ease;
+}
+
+/* Password Toggle Button Hover Effects */
+.form-group button:hover {
+    color: #2874f0 !important;
+}
+
+/* Success Message Styles */
+.success-message {
+    background-color: #f0f9ff;
+    color: #2874f0;
+    padding: 12px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    border: 1px solid #b3d9ff;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.success-message i {
+    color: #2874f0;
+}
+
+/* Enhanced Mobile Responsiveness */
+@media (max-width: 768px) {
+    .login-box {
+        flex-direction: column;
+        max-width: 500px;
+        margin: 0 10px;
+    }
+
+    .login-form-section {
+        border-right: none;
+        border-bottom: 1px solid #f0f0f0;
+        padding: 30px 25px;
+    }
+
+    .signup-section {
+        padding: 30px 25px;
+    }
+
+    .signup-image {
+        width: 150px;
+        height: 120px;
+    }
+
+    .login-title {
+        font-size: 24px;
+    }
+
+    .form-input {
+        font-size: 16px; /* Prevents zoom on iOS */
+    }
+
+    .login-btn-submit, .otp-btn {
+        font-size: 14px;
+        padding: 14px;
+    }
+
+    .benefits-list {
+        text-align: left;
+        font-size: 13px;
+    }
+
+    .benefits-list li {
+        padding: 8px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .login-container {
+        padding: 20px 15px;
+    }
+
+    .login-form-section {
+        padding: 25px 20px;
+    }
+
+    .signup-section {
+        padding: 25px 20px;
+    }
+
+    .signup-image {
+        width: 120px;
+        height: 100px;
+    }
+
+    .login-title {
+        font-size: 22px;
+    }
+
+    .login-subtitle {
+        font-size: 13px;
+    }
+
+    .signup-text h3 {
+        font-size: 20px;
+    }
+
+    .form-input {
+        padding: 14px 16px;
+        font-size: 16px;
+    }
+
+    .login-btn-submit, .otp-btn {
+        padding: 16px;
+        font-size: 16px;
+        font-weight: 600;
+    }
+
+    .terms-text {
+        font-size: 11px;
+    }
+
+    .benefits-list {
+        font-size: 12px;
+    }
+
+    .benefits-list li {
+        padding: 6px 0;
+        gap: 8px;
+    }
+
+    .benefits-list li i {
+        font-size: 14px;
+    }
+}
+
+/* Ultra Small Screens */
+@media (max-width: 360px) {
+    .login-container {
+        padding: 15px 10px;
+    }
+
+    .login-form-section, .signup-section {
+        padding: 20px 15px;
+    }
+
+    .login-title {
+        font-size: 20px;
+    }
+
+    .login-subtitle {
+        font-size: 12px;
+    }
+
+    .form-input {
+        padding: 12px 14px;
+    }
+
+    .login-btn-submit, .otp-btn {
+        padding: 14px;
+        font-size: 14px;
+    }
+}
+
+/* Tablet Landscape */
+@media (max-width: 1024px) and (orientation: landscape) {
+    .login-container {
+        padding: 20px;
+    }
+
+    .login-box {
+        max-width: 700px;
+    }
+
+    .login-form-section, .signup-section {
+        padding: 30px;
+    }
+}
+
+/* Enhanced Accessibility */
+.form-input:focus {
+    outline: 2px solid #2874f0;
+    outline-offset: 2px;
+}
+
+.login-btn-submit:focus,
+.otp-btn:focus {
+    outline: 2px solid #2874f0;
+    outline-offset: 2px;
+}
+
+/* High Contrast Mode Support */
+@media (prefers-contrast: high) {
+    .form-input {
+        border-width: 2px;
+    }
+
+    .login-btn-submit {
+        border: 2px solid #000;
+    }
+
+    .otp-btn {
+        border-width: 2px;
+    }
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+    .form-input,
+    .login-btn-submit,
+    .otp-btn,
+    .signup-link,
+    .error-message {
+        transition: none;
+        animation: none;
+    }
+
+    .product-card:hover {
+        transform: none;
+    }
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+    .login-page {
+        background-color: #1a1a1a;
+    }
+
+    .login-box {
+        background-color: #2d2d2d;
+        color: #fff;
+    }
+
+    .form-input {
+        background-color: #3d3d3d;
+        color: #fff;
+        border-color: #555;
+    }
+
+    .form-input::placeholder {
+        color: #aaa;
+    }
+
+    .login-subtitle {
+        color: #aaa;
+    }
+
+    .terms-text {
+        color: #aaa;
+    }
+
+    .divider::before {
+        background-color: #555;
+    }
+
+    .divider span {
+        background-color: #2d2d2d;
+        color: #aaa;
+    }
+
+    .login-link-section {
+        border-top-color: #555;
+    }
+
+    .login-link-section p {
+        color: #aaa;
+    }
+}
+

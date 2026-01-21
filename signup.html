@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Flipkart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="login-page">
+  
+
+    <!-- Header -->
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <img src="https://static-assets-web.flixcart.com/fk-p-linchpin-web/fk-cp-zion/img/flipkart-plus_8d85f4.png" alt="Flipkart">
+            </div>
+        </div>
+    </header>
+
+    <!-- Signup Container -->
+    <div class="login-container">
+        <div class="login-box">
+            <!-- Signup Form Section -->
+            <div class="login-form-section">
+                <h2 class="login-title">Create Account</h2>
+                <p class="login-subtitle">Enter your details to get started</p>
+                
+                <form class="signup-form" novalidate>
+                    <div class="form-group">
+                        <label for="signup-name" class="visually-hidden">Full Name</label>
+                        <input 
+                            type="text" 
+                            id="signup-name" 
+                            class="form-input" 
+                            placeholder="Enter your name" 
+                            required 
+                            aria-describedby="signup-name-error"
+                            autocomplete="name">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="signup-email" class="visually-hidden">Email or Mobile Number</label>
+                        <input 
+                            type="email" 
+                            id="signup-email" 
+                            class="form-input" 
+                            placeholder="Enter Email/Mobile number" 
+                            required 
+                            aria-describedby="signup-email-error"
+                            autocomplete="username">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="signup-password" class="visually-hidden">Password</label>
+                        <input 
+                            type="password" 
+                            id="signup-password" 
+                            class="form-input" 
+                            placeholder="Enter Password" 
+                            required 
+                            aria-describedby="signup-password-error"
+                            autocomplete="new-password">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="signup-confirm-password" class="visually-hidden">Confirm Password</label>
+                        <input 
+                            type="password" 
+                            id="signup-confirm-password" 
+                            class="form-input" 
+                            placeholder="Confirm Password" 
+                            required 
+                            aria-describedby="signup-confirm-password-error"
+                            autocomplete="new-password">
+                    </div>
+
+                    <div class="terms-text">
+                        By continuing, you agree to Flipkart's 
+                        <a href="#" class="link" aria-label="Read Flipkart's Terms of Use">Terms of Use</a> and 
+                        <a href="#" class="link" aria-label="Read Flipkart's Privacy Policy">Privacy Policy</a>
+                    </div>
+
+                    <button type="submit" class="login-btn-submit" aria-label="Create your Flipkart account">Create Account</button>
+
+                    <div class="divider">
+                        <span>OR</span>
+                    </div>
+
+                    <button type="button" class="otp-btn" aria-label="Sign Up with One Time Password">
+                        <i class="fas fa-mobile-alt" aria-hidden="true"></i> Sign Up with OTP
+                    </button>
+                </form>
+
+                <div class="login-link-section">
+                    <p>Already have an account? <a href="login.html" class="link" aria-label="Go to Login page">Login</a></p>
+                </div>
+            </div>
+
+            <!-- Benefits Section -->
+            <div class="signup-section">
+                <div class="signup-content">
+                    <img src="https://images.unsplash.com/photo-1556740758-90de374c12ad?w=400&h=300&fit=crop&q=80" alt="Person shopping online with mobile device" class="signup-image">
+                    <div class="signup-text">
+                        <h3>Join Flipkart Today!</h3>
+                        <ul class="benefits-list">
+                            <li><i class="fas fa-check-circle"></i> Fast & Free Delivery</li>
+                            <li><i class="fas fa-check-circle"></i> Exclusive Deals & Offers</li>
+                            <li><i class="fas fa-check-circle"></i> Easy Returns & Refunds</li>
+                            <li><i class="fas fa-check-circle"></i> 24/7 Customer Support</li>
+                            <li><i class="fas fa-check-circle"></i> Secure Payment Options</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>ABOUT</h3>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Flipkart Stories</a></li>
+                    <li><a href="#">Press</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>HELP</h3>
+                <ul>
+                    <li><a href="#">Payments</a></li>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Cancellation & Returns</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>POLICY</h3>
+                <ul>
+                    <li><a href="#">Return Policy</a></li>
+                    <li><a href="#">Terms Of Use</a></li>
+                    <li><a href="#">Security</a></li>
+                    <li><a href="#">Privacy</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>SOCIAL</h3>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">YouTube</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <div class="footer-icons">
+                    <a href="#"><i class="fas fa-copyright"></i> © 2024 Flipkart</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const loginForm = document.querySelector('.login-form');
+            const signupForm = document.querySelector('.signup-form');
+            const formInputs = document.querySelectorAll('.form-input');
+            const passwordInputs = document.querySelectorAll('input[type="password"]');
+            const emailInput = document.querySelector('input[type="email"]');
+            const textInput = document.querySelector('input[type="text"]');
+
+            // Form validation
+            function validateEmail(email) {
+                const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                return re.test(email);
+            }
+
+            function validatePhone(phone) {
+                const re = /^[6-9]\d{9}$/;
+                return re.test(phone);
+            }
+
+            function validatePassword(password) {
+                return password.length >= 6;
+            }
+
+            // Input validation feedback
+            formInputs.forEach(input => {
+                input.addEventListener('blur', function() {
+                    validateInput(this);
+                });
+
+                input.addEventListener('input', function() {
+                    this.classList.remove('error');
+                    const errorMsg = this.parentNode.querySelector('.error-message');
+                    if (errorMsg) {
+                        errorMsg.remove();
+                    }
+                });
+            });
+
+            function validateInput(input) {
+                const value = input.value.trim();
+                let isValid = true;
+                let errorMessage = '';
+
+                // Remove existing error message
+                const existingError = input.parentNode.querySelector('.error-message');
+                if (existingError) {
+                    existingError.remove();
+                }
+
+                input.classList.remove('error');
+
+                if (!value) {
+                    errorMessage = 'This field is required';
+                    isValid = false;
+                } else if (input.type === 'email' || input.placeholder.includes('Email')) {
+                    if (!validateEmail(value) && !validatePhone(value)) {
+                        errorMessage = 'Please enter a valid email or mobile number';
+                        isValid = false;
+                    }
+                } else if (input.type === 'password') {
+                    if (!validatePassword(value)) {
+                        errorMessage = 'Password must be at least 6 characters';
+                        isValid = false;
+                    }
+                } else if (input.placeholder.includes('name')) {
+                    if (value.length < 3) {
+                        errorMessage = 'Name must be at least 3 characters';
+                        isValid = false;
+                    }
+                }
+
+                if (!isValid) {
+                    input.classList.add('error');
+                    const errorDiv = document.createElement('div');
+                    errorDiv.className = 'error-message';
+                    errorDiv.textContent = errorMessage;
+                    input.parentNode.appendChild(errorDiv);
+                }
+
+                return isValid;
+            }
+
+            // Form submission
+            if (loginForm) {
+                loginForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    const inputs = this.querySelectorAll('.form-input');
+                    let isFormValid = true;
+
+                    inputs.forEach(input => {
+                        if (!validateInput(input)) {
+                            isFormValid = false;
+                        }
+                    });
+
+                    if (isFormValid) {
+                        // Show loading state
+                        const submitBtn = this.querySelector('.login-btn-submit');
+                        const originalText = submitBtn.textContent;
+                        submitBtn.textContent = 'Logging in...';
+                        submitBtn.disabled = true;
+
+                        // Simulate login process
+                        setTimeout(() => {
+                            alert('Login successful! Redirecting to home page...');
+                            submitBtn.textContent = originalText;
+                            submitBtn.disabled = false;
+                            // window.location.href = 'index.html';
+                        }, 2000);
+                    }
+                });
+            }
+
+            if (signupForm) {
+                signupForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    const inputs = this.querySelectorAll('.form-input');
+                    const password = this.querySelector('input[placeholder="Enter Password"]');
+                    const confirmPassword = this.querySelector('input[placeholder="Confirm Password"]');
+                    let isFormValid = true;
+
+                    inputs.forEach(input => {
+                        if (!validateInput(input)) {
+                            isFormValid = false;
+                        }
+                    });
+
+                    // Check password match
+                    if (password && confirmPassword && password.value !== confirmPassword.value) {
+                        confirmPassword.classList.add('error');
+                        const errorDiv = document.createElement('div');
+                        errorDiv.className = 'error-message';
+                        errorDiv.textContent = 'Passwords do not match';
+                        confirmPassword.parentNode.appendChild(errorDiv);
+                        isFormValid = false;
+                    }
+
+                    if (isFormValid) {
+                        // Show loading state
+                        const submitBtn = this.querySelector('.login-btn-submit');
+                        const originalText = submitBtn.textContent;
+                        submitBtn.textContent = 'Creating Account...';
+                        submitBtn.disabled = true;
+
+                        // Simulate signup process
+                        setTimeout(() => {
+                            alert('Account created successfully! Redirecting to login page...');
+                            submitBtn.textContent = originalText;
+                            submitBtn.disabled = false;
+                            // window.location.href = 'login.html';
+                        }, 2000);
+                    }
+                });
+            }
+
+            // OTP button functionality
+            const otpBtn = document.querySelector('.otp-btn');
+            if (otpBtn) {
+                otpBtn.addEventListener('click', function() {
+                    const emailInput = document.querySelector('input[placeholder*="Email/Mobile"]');
+                    if (emailInput && validateInput(emailInput)) {
+                        this.textContent = 'Sending OTP...';
+                        this.disabled = true;
+                        
+                        setTimeout(() => {
+                            alert('OTP has been sent to your registered email/mobile!');
+                            this.textContent = otpBtn.textContent.includes('Sign Up') ? 'Sign Up with OTP' : 'Request OTP';
+                            this.disabled = false;
+                        }, 1500);
+                    } else {
+                        alert('Please enter a valid email or mobile number first');
+                    }
+                });
+            }
+
+            // Password visibility toggle
+            passwordInputs.forEach(input => {
+                const wrapper = document.createElement('div');
+                wrapper.style.position = 'relative';
+                input.parentNode.insertBefore(wrapper, input);
+                wrapper.appendChild(input);
+
+                const toggleBtn = document.createElement('button');
+                toggleBtn.type = 'button';
+                toggleBtn.innerHTML = '<i class="fas fa-eye"></i>';
+                toggleBtn.style.cssText = `
+                    position: absolute;
+                    right: 12px;
+                    top: 50%;
+                    transform: translateY(-50%);
+                    background: none;
+                    border: none;
+                    color: #878787;
+                    cursor: pointer;
+                    font-size: 14px;
+                `;
+
+                wrapper.appendChild(toggleBtn);
+
+                toggleBtn.addEventListener('click', function() {
+                    const type = input.type === 'password' ? 'text' : 'password';
+                    input.type = type;
+                    this.innerHTML = type === 'password' ? '<i class="fas fa-eye"></i>' : '<i class="fas fa-eye-slash"></i>';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+
